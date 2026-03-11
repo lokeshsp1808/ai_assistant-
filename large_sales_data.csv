@@ -1,0 +1,201 @@
+Order_ID,Customer,Product,Region,Quantity,Revenue,Date
+1,Wipro,Server,Germany,37,86050,2026-01-20
+2,Wipro,Server,USA,8,35481,2025-12-19
+3,HCL,Cloud Service,UK,27,65761,2025-10-30
+4,HP,Server,USA,1,175376,2025-04-15
+5,TCS,Cloud Service,India,44,82348,2025-07-08
+6,HP,Software License,Singapore,19,134957,2025-10-20
+7,HCL,Software License,USA,33,20591,2026-02-19
+8,Dell,Cloud Service,India,23,153018,2025-10-10
+9,Tech Mahindra,Security Suite,India,15,39173,2025-12-06
+10,Infosys,Cloud Service,Singapore,22,101841,2025-12-26
+11,TCS,Software License,Singapore,36,11576,2025-07-29
+12,HP,Router,Germany,40,34219,2025-11-14
+13,IBM,Security Suite,Singapore,39,28878,2025-09-23
+14,Wipro,Router,Germany,35,32528,2026-02-24
+15,HCL,Server,USA,35,32330,2026-01-24
+16,Dell,Software License,USA,43,29277,2025-09-19
+17,Tech Mahindra,Router,USA,26,34779,2025-03-03
+18,HCL,Software License,Singapore,30,59560,2025-09-30
+19,HP,Software License,USA,22,152248,2025-05-18
+20,Wipro,Router,USA,16,175344,2026-01-27
+21,HCL,Server,Singapore,36,39507,2025-06-21
+22,Wipro,Security Suite,Singapore,49,30040,2026-01-08
+23,IBM,Software License,USA,33,66715,2025-11-05
+24,TCS,Cloud Service,USA,14,54511,2025-07-10
+25,HCL,Cloud Service,India,4,46259,2025-05-06
+26,HCL,Cloud Service,India,9,121156,2025-08-03
+27,IBM,Security Suite,Germany,1,188178,2025-08-24
+28,Dell,Cloud Service,India,35,33717,2025-04-10
+29,Wipro,Software License,USA,39,50592,2025-08-26
+30,Wipro,Router,Germany,44,19564,2025-10-02
+31,TCS,Cloud Service,Singapore,12,193179,2025-09-08
+32,Dell,Software License,Germany,12,145892,2025-03-07
+33,Tech Mahindra,Server,UK,43,114616,2025-05-24
+34,Accenture,Security Suite,Singapore,18,13794,2025-08-06
+35,Dell,Router,UK,10,114526,2025-03-06
+36,IBM,Router,India,11,137948,2025-05-06
+37,TCS,Software License,UK,4,80089,2025-09-08
+38,Wipro,Router,UK,21,25087,2025-07-01
+39,TCS,Router,UK,47,159412,2025-12-03
+40,Accenture,Router,USA,4,175285,2025-12-01
+41,Tech Mahindra,Router,Germany,39,24798,2026-03-01
+42,Infosys,Cloud Service,Germany,32,119551,2025-08-13
+43,Accenture,Software License,Germany,39,67056,2025-11-13
+44,Tech Mahindra,Software License,UK,18,17793,2025-04-08
+45,HP,Server,Singapore,38,70591,2025-05-11
+46,IBM,Security Suite,India,25,192178,2026-01-01
+47,Dell,Router,India,10,142901,2025-03-19
+48,IBM,Security Suite,UK,39,179569,2025-11-26
+49,TCS,Router,Germany,48,138960,2025-08-10
+50,HCL,Cloud Service,India,40,62068,2025-04-01
+51,Tech Mahindra,Router,Singapore,29,132714,2025-06-26
+52,TCS,Security Suite,USA,34,132577,2025-03-11
+53,HCL,Router,India,28,69800,2025-11-30
+54,IBM,Router,Singapore,7,162877,2025-09-17
+55,IBM,Router,USA,18,175085,2025-09-23
+56,Accenture,Server,Singapore,8,176618,2025-06-19
+57,IBM,Security Suite,Singapore,13,149539,2026-02-12
+58,Accenture,Security Suite,India,36,194284,2025-11-02
+59,TCS,Server,USA,20,176394,2025-05-12
+60,Dell,Router,Singapore,43,163887,2025-08-27
+61,Tech Mahindra,Router,India,10,145616,2025-10-16
+62,TCS,Security Suite,USA,37,76424,2026-01-28
+63,Wipro,Server,Singapore,48,70012,2025-06-04
+64,IBM,Server,Singapore,36,157479,2025-10-16
+65,TCS,Security Suite,UK,12,186921,2025-12-06
+66,Accenture,Router,USA,14,40017,2025-10-10
+67,TCS,Software License,India,10,124151,2025-08-06
+68,HP,Software License,Singapore,40,63586,2026-02-05
+69,Accenture,Security Suite,Germany,27,87042,2025-04-17
+70,IBM,Router,Singapore,29,94101,2025-06-22
+71,HP,Software License,UK,30,196284,2025-07-11
+72,Wipro,Server,Singapore,23,106767,2025-03-14
+73,Tech Mahindra,Server,UK,21,130956,2025-09-22
+74,HCL,Security Suite,India,31,76302,2025-10-15
+75,IBM,Security Suite,USA,42,130636,2025-07-29
+76,IBM,Cloud Service,Germany,9,74507,2025-08-07
+77,IBM,Security Suite,Germany,37,180564,2026-01-18
+78,Accenture,Router,Singapore,1,151880,2025-07-24
+79,HP,Server,UK,46,71257,2025-12-16
+80,Dell,Security Suite,USA,10,161365,2025-11-20
+81,IBM,Software License,Germany,23,167006,2025-11-19
+82,Tech Mahindra,Cloud Service,Singapore,49,51555,2025-10-21
+83,Dell,Router,UK,6,191465,2025-07-20
+84,Dell,Server,Singapore,32,180395,2025-08-12
+85,Infosys,Server,India,43,35083,2025-10-12
+86,Tech Mahindra,Security Suite,Singapore,14,167883,2025-10-14
+87,IBM,Software License,India,47,109641,2025-08-15
+88,Tech Mahindra,Cloud Service,India,3,40802,2025-11-23
+89,Accenture,Cloud Service,UK,22,78892,2025-03-10
+90,Infosys,Cloud Service,Germany,33,109306,2025-04-12
+91,Accenture,Server,Germany,28,186144,2025-04-01
+92,HP,Server,UK,16,148759,2025-10-02
+93,Infosys,Software License,Germany,8,161990,2025-08-30
+94,Tech Mahindra,Router,India,25,119227,2025-09-17
+95,Infosys,Cloud Service,USA,48,62507,2025-10-13
+96,Accenture,Software License,Singapore,30,78867,2025-05-05
+97,Accenture,Router,India,37,115356,2025-03-12
+98,Dell,Server,India,31,95017,2026-01-23
+99,HP,Router,UK,29,66408,2025-06-01
+100,Tech Mahindra,Software License,India,34,65882,2025-03-26
+101,HCL,Router,Germany,9,80126,2025-07-30
+102,Infosys,Cloud Service,USA,7,26003,2025-03-12
+103,Infosys,Router,Germany,31,199823,2025-07-16
+104,Infosys,Software License,Singapore,29,69682,2025-06-17
+105,HCL,Server,UK,29,76742,2025-09-08
+106,IBM,Server,Germany,18,89426,2025-03-30
+107,Dell,Server,UK,5,141137,2026-02-01
+108,TCS,Server,Singapore,41,128100,2025-10-19
+109,Accenture,Security Suite,USA,20,69222,2025-09-12
+110,HP,Cloud Service,USA,23,99981,2025-04-19
+111,Accenture,Security Suite,Singapore,19,108322,2025-05-25
+112,TCS,Security Suite,India,3,73809,2025-10-10
+113,Accenture,Server,USA,31,104379,2025-11-25
+114,HCL,Server,India,44,67943,2026-01-14
+115,TCS,Server,Germany,15,40575,2025-06-18
+116,HP,Security Suite,India,45,65156,2025-05-25
+117,Wipro,Cloud Service,USA,39,89566,2025-08-20
+118,Dell,Cloud Service,Singapore,4,129827,2025-10-09
+119,Tech Mahindra,Security Suite,USA,26,28062,2025-04-11
+120,HCL,Cloud Service,UK,41,77117,2026-02-09
+121,Wipro,Security Suite,UK,13,180857,2025-10-18
+122,Wipro,Router,Germany,15,116145,2025-05-31
+123,HCL,Security Suite,Germany,11,116001,2025-10-27
+124,Accenture,Cloud Service,Germany,50,69371,2025-03-30
+125,TCS,Software License,Germany,36,112705,2025-07-09
+126,HCL,Router,Singapore,35,125030,2026-02-03
+127,Tech Mahindra,Router,Singapore,19,87604,2026-02-07
+128,HCL,Security Suite,Germany,16,104635,2025-03-09
+129,Tech Mahindra,Cloud Service,USA,39,115656,2025-05-25
+130,Dell,Security Suite,Singapore,46,30948,2025-05-14
+131,TCS,Cloud Service,Singapore,35,76196,2025-04-02
+132,Wipro,Software License,USA,22,105458,2025-04-03
+133,IBM,Software License,India,3,71010,2025-09-21
+134,TCS,Security Suite,Singapore,20,73617,2025-07-12
+135,Tech Mahindra,Security Suite,UK,33,131636,2025-06-19
+136,TCS,Server,Germany,18,51318,2025-07-20
+137,Dell,Server,Germany,11,161439,2025-10-04
+138,Wipro,Server,USA,34,45372,2025-09-01
+139,Wipro,Server,USA,42,21175,2025-03-12
+140,Infosys,Router,India,3,177908,2025-08-01
+141,Dell,Server,Singapore,8,138188,2025-05-31
+142,Dell,Cloud Service,India,18,24536,2025-11-08
+143,IBM,Software License,Singapore,40,107314,2025-10-03
+144,Dell,Router,Singapore,31,15763,2025-07-02
+145,HCL,Cloud Service,Singapore,15,27580,2025-10-15
+146,HP,Software License,Germany,17,15164,2026-02-06
+147,TCS,Security Suite,India,20,168439,2025-10-08
+148,Accenture,Software License,India,39,163410,2026-02-07
+149,HCL,Router,USA,1,25437,2026-01-26
+150,TCS,Router,USA,35,197704,2025-09-11
+151,Dell,Cloud Service,Germany,30,183089,2026-01-24
+152,Dell,Cloud Service,UK,29,12849,2025-03-02
+153,Infosys,Cloud Service,Germany,21,75810,2025-07-04
+154,Tech Mahindra,Security Suite,Germany,32,166836,2025-03-13
+155,HCL,Router,USA,35,129006,2025-11-27
+156,Accenture,Cloud Service,USA,40,44980,2025-03-19
+157,Wipro,Server,Germany,40,54368,2025-10-18
+158,Infosys,Cloud Service,India,30,90313,2026-01-09
+159,TCS,Software License,Germany,35,23848,2026-01-27
+160,Dell,Security Suite,Germany,1,170790,2025-08-03
+161,Infosys,Server,UK,41,12967,2025-05-11
+162,Infosys,Security Suite,India,24,159160,2025-11-03
+163,Dell,Security Suite,USA,32,194719,2025-08-23
+164,Infosys,Software License,India,37,50024,2025-07-07
+165,IBM,Server,Germany,46,85945,2025-06-12
+166,Infosys,Cloud Service,India,22,92420,2026-01-14
+167,Infosys,Software License,UK,14,170811,2025-06-03
+168,IBM,Security Suite,Germany,25,190130,2025-09-02
+169,Dell,Security Suite,UK,32,134176,2026-01-31
+170,Infosys,Software License,UK,34,137392,2026-01-17
+171,HP,Server,UK,33,44172,2025-11-28
+172,Accenture,Software License,Germany,31,53209,2025-05-15
+173,Dell,Cloud Service,USA,1,80286,2026-01-12
+174,Accenture,Cloud Service,Germany,44,81202,2025-05-24
+175,HP,Router,Germany,23,100289,2025-05-05
+176,Dell,Security Suite,Germany,39,20092,2026-01-17
+177,Accenture,Security Suite,India,27,141730,2025-04-07
+178,TCS,Router,UK,17,193474,2025-05-03
+179,TCS,Router,India,47,198997,2025-03-16
+180,Accenture,Router,UK,45,193198,2026-02-08
+181,HP,Security Suite,Germany,20,147261,2025-09-03
+182,TCS,Cloud Service,USA,1,112723,2025-04-10
+183,Accenture,Software License,Germany,48,25412,2025-03-29
+184,Accenture,Software License,Singapore,36,108162,2025-04-15
+185,Tech Mahindra,Cloud Service,Singapore,8,139791,2025-10-21
+186,Accenture,Server,Singapore,27,134528,2025-09-21
+187,Wipro,Security Suite,USA,13,137490,2025-06-19
+188,Infosys,Security Suite,Germany,16,157963,2025-09-25
+189,Wipro,Cloud Service,Singapore,42,115742,2025-05-17
+190,IBM,Cloud Service,India,40,61178,2025-04-20
+191,IBM,Security Suite,UK,9,113902,2025-04-20
+192,HP,Software License,Germany,1,33647,2025-07-06
+193,Tech Mahindra,Server,UK,16,32325,2025-04-24
+194,Infosys,Router,India,26,175661,2025-08-19
+195,Tech Mahindra,Cloud Service,UK,39,29646,2026-02-09
+196,HCL,Cloud Service,USA,19,71065,2026-02-19
+197,IBM,Security Suite,India,28,57309,2026-01-02
+198,TCS,Router,UK,23,117199,2025-05-04
+199,Dell,Software License,Singapore,37,160198,2025-09-18
+200,Dell,Security Suite,USA,27,147504,2025-10-26

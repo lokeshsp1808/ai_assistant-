@@ -1,0 +1,4 @@
+Order_ID,Customer,Date,Product,Quantity,Revenue
+1001,Airtel,2026-01-05,Router,10,50000
+1002,Jio,2026-01-07,SIM Pack,200,80000   
+1003,TCS,2026-02-10,Server,5,200000

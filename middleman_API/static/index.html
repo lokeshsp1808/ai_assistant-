@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAP-LLM Middleman</title>
+    <!-- Modern Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+        <!-- Sidebar placeholder for future features -->
+        <aside class="sidebar">
+            <div class="sidebar-header" style="display: flex; justify-content: space-between; align-items: center;">
+                <h2>Middleman AI</h2>
+                <button id="new-chat-btn" title="New Chat"
+                    style="background: none; border: none; color: var(--text-primary); cursor: pointer;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="12" y1="5" x2="12" y2="19"></line>
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                    </svg>
+                </button>
+            </div>
+            <ul class="nav-links" id="chat-list">
+                <!-- Chats will be populated here -->
+            </ul>
+            <div class="connection-status">
+                <div class="status-indicator online"></div>
+                API Connected
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-wrapper">
+            <!-- Header -->
+            <header class="chat-header">
+                <h1>Phi-3 Assistant</h1>
+                <p>SAP Box Backend Integration</p>
+            </header>
+
+            <!-- Chat History -->
+            <div class="chat-container" id="chat-container">
+                <div class="message-group ai-message-group">
+                    <div class="avatar ai-avatar">🤖</div>
+                    <div class="message ai-message">
+                        Hello! I am connected to your SAP system via the Middleman API. How can I help you today?
+                    </div>
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="input-container">
+                <form id="chat-form">
+                    <input type="text" id="user-input" placeholder="Type a message to send to SAP..."
+                        autocomplete="off" />
+                    <button type="submit" id="send-button">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                </form>
+                <div class="typing-indicator" id="loading-indicator">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+
+</html>
